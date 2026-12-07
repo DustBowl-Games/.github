@@ -52,7 +52,7 @@ Most platform services, Helm desired state, and internal runbooks live in privat
 | Repository | Purpose |
 |---|---|
 | [**status**](https://github.com/DustBowl-Games/status) | Public uptime monitor and fleet status page powered by Upptime ([status.dustbowl.games](https://status.dustbowl.games)). |
-| [**Discord-Conduit**](https://github.com/DustBowl-Games/Discord-Conduit) | MIT-licensed desktop app (.NET / Avalonia) for migrating Discord messages, attachments, and reactions while preserving author identity. |
+| [**Discord&#8209;Conduit**](https://github.com/DustBowl-Games/Discord-Conduit) | MIT-licensed desktop app (.NET / Avalonia) for migrating Discord messages, attachments, and reactions while preserving author identity. |
 | [**.github**](https://github.com/DustBowl-Games/.github) | Org profile, reusable GitHub Actions CI/security workflows, shared Semgrep rules, and security policy. |
 
 ## Security Disclosure
