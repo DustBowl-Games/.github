@@ -147,6 +147,7 @@ Builds, enforces `NuGetAudit` (`low`/`moderate`/`high`/`critical`), optionally c
 | `treat_warnings_as_errors` | boolean | `false` | Pass `-p:TreatWarningsAsErrors=true` to `dotnet build` |
 | `warning_level` | string | `""` | Optional MSBuild `WarningLevel` property (e.g. `9999`) |
 | `enforce_code_style` | boolean | `false` | Pass `-p:EnforceCodeStyleInBuild=true` to `dotnet build` |
+| `upload_sbom` | boolean | `false` | Upload CycloneDX SBOM as a workflow artifact |
 
 ```yaml
 jobs:
